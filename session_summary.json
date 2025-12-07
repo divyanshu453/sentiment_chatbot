@@ -1,0 +1,184 @@
+{
+  "statement_level": [
+    {
+      "text": "Your service disappoints me",
+      "label": "Negative",
+      "scores": {
+        "neg": 0.464,
+        "neu": 0.536,
+        "pos": 0.0,
+        "compound": -0.3818
+      }
+    },
+    {
+      "text": "Last experience was bette",
+      "label": "Neutral",
+      "scores": {
+        "neg": 0.0,
+        "neu": 1.0,
+        "pos": 0.0,
+        "compound": 0.0
+      }
+    },
+    {
+      "text": "i was late today for office",
+      "label": "Neutral",
+      "scores": {
+        "neg": 0.0,
+        "neu": 1.0,
+        "pos": 0.0,
+        "compound": 0.0
+      }
+    },
+    {
+      "text": "your experience was not good with me",
+      "label": "Negative",
+      "scores": {
+        "neg": 0.286,
+        "neu": 0.714,
+        "pos": 0.0,
+        "compound": -0.3412
+      }
+    },
+    {
+      "text": "please give me a joke",
+      "label": "Positive",
+      "scores": {
+        "neg": 0.0,
+        "neu": 0.308,
+        "pos": 0.692,
+        "compound": 0.5423
+      }
+    },
+    {
+      "text": "done",
+      "label": "Neutral",
+      "scores": {
+        "neg": 0.0,
+        "neu": 1.0,
+        "pos": 0.0,
+        "compound": 0.0
+      }
+    }
+  ],
+  "conversation_level": {
+    "overall_label": "Neutral",
+    "mean_compound": -0.030116666666666663,
+    "details": {
+      "mean_compound": -0.030116666666666663,
+      "num_statements": 6,
+      "label_counts": {
+        "Positive": 1,
+        "Neutral": 3,
+        "Negative": 2
+      },
+      "per_statement": [
+        {
+          "label": "Negative",
+          "scores": {
+            "neg": 0.464,
+            "neu": 0.536,
+            "pos": 0.0,
+            "compound": -0.3818
+          }
+        },
+        {
+          "label": "Neutral",
+          "scores": {
+            "neg": 0.0,
+            "neu": 1.0,
+            "pos": 0.0,
+            "compound": 0.0
+          }
+        },
+        {
+          "label": "Neutral",
+          "scores": {
+            "neg": 0.0,
+            "neu": 1.0,
+            "pos": 0.0,
+            "compound": 0.0
+          }
+        },
+        {
+          "label": "Negative",
+          "scores": {
+            "neg": 0.286,
+            "neu": 0.714,
+            "pos": 0.0,
+            "compound": -0.3412
+          }
+        },
+        {
+          "label": "Positive",
+          "scores": {
+            "neg": 0.0,
+            "neu": 0.308,
+            "pos": 0.692,
+            "compound": 0.5423
+          }
+        },
+        {
+          "label": "Neutral",
+          "scores": {
+            "neg": 0.0,
+            "neu": 1.0,
+            "pos": 0.0,
+            "compound": 0.0
+          }
+        }
+      ]
+    }
+  },
+  "trend_summary": "Sentiment improved over the conversation (upward trend).",
+  "history": [
+    {
+      "from": "user",
+      "text": "Your service disappoints me"
+    },
+    {
+      "from": "bot",
+      "text": "I'm sorry to hear that. Can you share more details so I can help?"
+    },
+    {
+      "from": "user",
+      "text": "Last experience was bette"
+    },
+    {
+      "from": "bot",
+      "text": "Thanks for sharing. Tell me more or say 'done' when finished."
+    },
+    {
+      "from": "user",
+      "text": "i was late today for office"
+    },
+    {
+      "from": "bot",
+      "text": "Thanks for sharing. Tell me more or say 'done' when finished."
+    },
+    {
+      "from": "user",
+      "text": "your experience was not good with me"
+    },
+    {
+      "from": "bot",
+      "text": "I'm sorry to hear that. Can you share more details so I can help?"
+    },
+    {
+      "from": "user",
+      "text": "please give me a joke"
+    },
+    {
+      "from": "bot",
+      "text": "Thanks for sharing. Tell me more or say 'done' when finished."
+    },
+    {
+      "from": "user",
+      "text": "done"
+    },
+    {
+      "from": "bot",
+      "text": "Thanks \u2014 I'll summarize the conversation sentiment now."
+    }
+  ]
+}
